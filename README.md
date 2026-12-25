@@ -1,27 +1,27 @@
 ## tonjunli
 
-**Software Development Engineer in Test (SDET)** · 测试开发工程师  
-Quality Engineering · Test Automation · CI/CD Infrastructure
+**QA & Test Automation Intern** · 软件测试 / 测试开发实习生  
+API & UI Automation · Python · Pytest · Playwright
 
-Focused on building reliable, maintainable test automation systems across API, UI, and database layers, with an emphasis on deterministic execution, parallel isolation, and CI/CD quality gates.  
-专注于构建高可靠、可维护的 API / UI / DB 全链路自动化测试体系，聚焦执行稳定性治理、多进程并发隔离与 CI/CD 质量门禁建设。
+Building hands-on test automation projects across API, UI, and database layers while learning engineering practices in test stability and CI/CD.  
+目前专注于接口、UI 与数据库自动化测试实践，持续学习测试稳定性优化与 CI/CD 工程化落地。
 
 ---
 
-### Core Focus · 核心方向
+### What I Practice · 实践方向
 
-- **Hybrid Test Architecture · 混合自动化架构**  
-  End-to-end verification combining REST APIs, browser UI automation, and direct database state assertions.  
-  融合接口、UI 与数据库三端断言，实现业务链路与数据一致性闭环校验。
-- **Concurrency & Isolation · 并发执行与隔离**  
-  Parallel test execution with `pytest-xdist`, per-worker session/auth isolation (`storage_state`), and deterministic fixtures.  
-  基于 `pytest-xdist` 与按 Worker 隔离的 `storage_state` 会话机制，消除并发串扰与用例不稳定问题。
-- **Fault Injection & Resilience · 故障注入与容错验证**  
-  Network interception (`page.route()`) to validate error handling, degraded states, and edge cases.  
-  利用 Playwright 网络拦截能力模拟异常响应与弱网场景，验证系统降级与容错表现。
-- **CI/CD & Observability · 持续集成与可观测性**  
-  Containerized test environments with Docker Compose, automated GitHub Actions pipelines, and structured Allure reporting.  
-  基于 Docker Compose 构建可复现测试环境，结合 GitHub Actions 与 Allure 实现质量报告自动化输出。
+- **API + UI + DB Testing · 混合自动化测试**  
+  Combining REST APIs, Playwright UI automation, and MySQL assertions to verify end-to-end business flows and data consistency.  
+  结合接口、Playwright UI 与数据库断言，验证核心业务链路与数据一致性。
+- **Parallel Execution & Isolation · 并发执行与会话隔离**  
+  Practicing parallel test runs with `pytest-xdist` and per-worker `storage_state` isolation to reduce test flakiness.  
+  基于 `pytest-xdist` 与按 Worker 隔离的 `storage_state` 会话机制，减少并发执行时的用例串扰。
+- **Network Interception & Edge Cases · 异常与边界场景测试**  
+  Using Playwright `page.route()` to simulate API errors and latency for frontend/backend resilience checks.  
+  使用 Playwright 网络拦截模拟接口异常与延迟，覆盖常见异常与边界场景。
+- **CI/CD & Test Reporting · 持续集成与测试报告**  
+  Running containerized test suites with Docker Compose, GitHub Actions, and Allure reports.  
+  结合 Docker Compose、GitHub Actions 与 Allure，实现测试环境的快速复现与报告自动生成。
 
 ---
 
@@ -32,15 +32,15 @@ Focused on building reliable, maintainable test automation systems across API, U
 | **Languages · 编程语言** | Python, SQL, Shell |
 | **Test Frameworks · 测试框架** | Pytest, Playwright, pytest-xdist, Allure |
 | **API & Data · 接口与数据** | REST API, OAuth2, Requests, MySQL (PyMySQL) |
-| **DevOps & CI/CD · 工程与流水线** | Docker, Docker Compose, GitHub Actions, Git, Linux |
+| **Tools & CI/CD · 工具与流水线** | Docker, Docker Compose, GitHub Actions, Git, Linux |
 
 ---
 
-### Featured Project · 代表项目
+### Featured Project · 实践项目
 
 #### [`openemr-hybrid-test-framework`](https://github.com/naohuaf/openemr-hybrid-test-framework)
-Production-oriented hybrid automation framework targeting OpenEMR / 面向 OpenEMR 的生产级混合自动化测试框架：
-- **3-Way Consistency Verification · 三端一致性校验**：打通 OAuth2/REST API、Playwright UI 与 PyMySQL 数据库状态校验。
-- **Parallel-Safe Execution · 并发安全执行**：`pytest-xdist` 下按 Worker 隔离 `storage_state`，保障多进程稳定运行。
-- **Fault Injection · 确定性故障注入**：通过 `page.route()` 精准注入接口错误与延迟，覆盖关键异常分支。
-- **Continuous Delivery · 持续交付闭环**：集成 Docker Compose 环境编排、GitHub Actions 流水线与 Allure 可视化报告。
+Hybrid automation test framework practice targeting OpenEMR / 面向 OpenEMR 的混合自动化测试框架实践：
+- **3-Way Verification · 三端联合校验**：打通 OAuth2/REST API、Playwright UI 与 PyMySQL 数据库状态核对。
+- **Parallel Isolation · 并发隔离**：`pytest-xdist` 下按 Worker 隔离 `storage_state`，提升多进程运行稳定性。
+- **Fault Simulation · 异常场景模拟**：通过 `page.route()` 注入接口错误与延迟，验证异常分支处理。
+- **CI/CD Workflow · 自动化流水线**：集成 Docker Compose 环境编排、GitHub Actions 自动运行与 Allure 报告输出。
